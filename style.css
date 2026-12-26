@@ -77,7 +77,8 @@ nav.open{display:flex}
 .hero div{bottom:13%;font-size:3.4vw}
 h1{font-size:4.2vw;bottom:3%}
 h2{font-size:clamp(20px,4.6vw,28px)}
-#rolunk{padding-block:3vw 5vw;font-size:min(3.5vw,14px)}
+#rolunk{--art-height:14.5vw;padding-block:3vw 5vw;font-size:min(3.5vw,14px)}
+.accordion{height:12vw;right:4.5%;transform:translateY(-50%)}
 .leaf{width:32vw}
 #rolunk h2{font-size:min(5vw,21px)}
 #rolunk p{margin-block:3vw;line-height:1.4}
