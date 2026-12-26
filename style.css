@@ -26,7 +26,7 @@ h2{font-size:3.2vw}
 #rolunk p{margin:0 auto 1.8vw}
 #rolunk>p,#rolunk h2,#rolunk summary{white-space:nowrap}
 .instrument{position:absolute;top:50%;height:var(--art-height);pointer-events:none}
-.accordion{right:12%;transform:translate(50%,-50%)}
+.accordion{right:3.4%;transform:translateY(-50%)}
 /* The tuba artwork spans y=80..897 on a 1000px transparent canvas. */
 .tuba{left:12%;height:calc(var(--art-height) / .817);transform:translate(-49.5%,-48.85%)}
 button,summary,.btn{font:inherit;display:inline-block;border:0;border-radius:.55vw;background:var(--brown);color:var(--cream);padding:.75vw 1.2vw;cursor:pointer}
