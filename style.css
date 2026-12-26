@@ -88,7 +88,7 @@ button,summary,.btn,#shows{padding:10px 14px;font-size:14px;border-radius:5px}
 #koncertek,#media{padding:24px 0}
 #koncertek h2:before,#koncertek h2:after,.brush:before,.brush:after{width:10vw}
 .events{flex-direction:column;margin:16px auto}
-article{width:min(86vw,410px);height:min(26vw,125px);font-size:min(4.5vw,22px)}
+article{width:min(80vw,380px);height:min(26vw,125px);font-size:min(4.5vw,22px)}
 article div:first-child{font-size:1.4em}
 small{font-size:.65em}
 #media h2{max-width:72%;margin:auto}
