@@ -1,12 +1,12 @@
 *{box-sizing:border-box}
-:root{--green:#09500d;--cream:#f8f1df;--brown:#704a19}
+:root{--green:#09500d;--cream:#f8f1df;--brown:#592b0c}
 body{margin:0;background:var(--cream);font:2.1vw/1.18 Arial,sans-serif;color:var(--green);text-align:center}
 a{color:inherit;text-decoration:none}
 header,nav,.decor,.events,.hero div,h1{display:flex;align-items:center;justify-content:center}
 header,footer,#koncertek{background:var(--green);color:var(--cream)}
 header{justify-content:space-between;padding:1.9vw 2.4vw;position:relative;z-index:3;font-size:2.25vw}
 nav{gap:1.55vw;font-size:2vw}
-nav a:first-child,header a:hover{text-decoration:underline;text-underline-offset:.2em}
+nav a[aria-current],header a:hover{text-decoration:underline;text-underline-offset:.2em}
 header button{display:none}
 .hero{position:relative;color:var(--cream);background:#243715}
 .hero img{width:100%;display:block}
@@ -19,20 +19,18 @@ h1:before,h1:after,.decor:before,.decor:after{content:'';width:9vw;height:4.2vw;
 .check{height:6vw;background:url(assets/check.webp) center/100% 100%}
 section{position:relative}
 h2,p{margin:0}
-h2{font-size:3.2vw}
+h2,.about h1{font-size:3.2vw}
 #rolunk{--art-height:15.6vw;padding:.1vw 24% 3.2vw;min-height:31.2vw}
 .leaf{display:block;width:22vw;margin:.6vw auto 0}
 #rolunk h2{margin:1vw auto 2.2vw}
 #rolunk p{margin:0 auto 1.8vw}
-#rolunk>p,#rolunk h2,#rolunk summary{white-space:nowrap}
+#rolunk>p,#rolunk h2,#rolunk .more{white-space:nowrap}
 .instrument{position:absolute;top:50%;height:var(--art-height);pointer-events:none}
 .accordion{right:3.4%;transform:translateY(-50%)}
 /* The tuba artwork spans y=80..897 on a 1000px transparent canvas. */
 .tuba{left:12%;height:calc(var(--art-height) / .817);transform:translate(-49.5%,-48.85%)}
-button,summary,.btn{font:inherit;display:inline-block;border:0;border-radius:.55vw;background:var(--brown);color:var(--cream);padding:.75vw 1.2vw;cursor:pointer}
-summary::-webkit-details-marker{display:none}
-details[open] summary{margin-bottom:1em}
-button:hover,summary:hover,.btn:hover{filter:brightness(1.18);box-shadow:0 0 0 2px currentColor}
+button,.more,.btn{font:inherit;display:inline-block;border:0;border-radius:.55vw;background:var(--brown);color:var(--cream);padding:.75vw 1.2vw;cursor:pointer}
+button:hover,.more:hover,.btn:hover{filter:brightness(1.18);box-shadow:0 0 0 2px currentColor}
 #koncertek{border-top:1.6vw double var(--cream);padding:2.2vw 0 1.7vw}
 .decor{gap:1.5vw;font-weight:500}
 #koncertek h2:before,#koncertek h2:after{background-image:url(assets/line.webp);width:25vw;height:5vw}
@@ -76,15 +74,15 @@ nav.open{display:flex}
 .hero img{height:65vw;object-fit:cover}
 .hero div{bottom:13%;font-size:3.4vw}
 h1{font-size:4.2vw;bottom:3%}
-h2{font-size:clamp(20px,4.6vw,28px)}
+h2,.about h1{font-size:clamp(20px,4.6vw,28px)}
 #rolunk{--art-height:14.5vw;padding-block:3vw 5vw;font-size:min(3.5vw,14px)}
 .accordion{height:12vw;right:4.5%;transform:translateY(-50%)}
 .leaf{width:32vw}
 #rolunk h2{font-size:min(5vw,21px)}
 #rolunk p{margin-block:3vw;line-height:1.4}
 #rolunk>p{font-size:min(2.55vw,14px)}
-button,summary,.btn,#shows{padding:10px 14px;font-size:14px;border-radius:5px}
-#rolunk summary{font-size:inherit;padding:clamp(6px,2.5vw,10px) clamp(8px,3.5vw,14px)}
+button,.more,.btn,#shows{padding:10px 14px;font-size:14px;border-radius:5px}
+#rolunk .more{font-size:inherit;padding:clamp(6px,2.5vw,10px) clamp(8px,3.5vw,14px)}
 #koncertek,#media{padding:24px 0}
 #koncertek h2:before,#koncertek h2:after,.brush:before,.brush:after{width:10vw}
 .events{flex-direction:column;margin:16px auto}
@@ -115,14 +113,44 @@ footer{font-size:11px;padding:16px}
   font-weight: 400 700;
   font-display: swap;
 }
-.brand, h1, h2 {
+.brand, h1, h2, .about h1 {
   font-family: Lora, Georgia, serif;
   font-weight: 650;
 }
 .brand { font-size: 1.04em; }
-h1 { letter-spacing: .025em; }
+.hero h1 { letter-spacing: .025em; }
 h2.decor { font-weight: 600; }
 @media (max-width: 760px) {
   .brand { font-size: min(5.2vw, 22px); }
   h1 { font-size: 4vw; }
+}
+
+.about{font-family:Lora,Georgia,serif}
+.about h1{position:static;color:var(--brown);text-shadow:none;text-transform:none;padding:1.6vw 0}
+.about h1:before,.about h1:after{width:22vw;background-image:url(assets/rule.webp);transform:none}
+.about h1:after{transform:scaleX(-1)}
+.story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;padding:3.6vw 4.5vw;background:var(--green);color:var(--cream);text-align:left;border-block:1.5vw double var(--brown);background-clip:padding-box}
+.story img{display:block;width:100%;border-radius:1.8vw;border:3px solid var(--cream)}
+.story div{position:relative;font-size:max(15px,1.5vw);line-height:1.35}
+.story p{text-align:justify;hyphens:auto}
+.story div:before,.story div:after{content:'';position:absolute;left:-3vw}
+.story div:before{height:100%;border-left:1px solid}
+.story div:after{top:50%;width:.9vw;height:.9vw;border:2px solid;background:var(--green);box-shadow:0 0 0 .45vw var(--green);transform:translate(-50%,-50%) rotate(45deg)}
+.story h2{font-size:max(18px,2.1vw);line-height:1.18;margin-bottom:.4em;text-wrap:balance}
+.members{padding:2vw 5% 3vw;border-bottom:.8vw double var(--brown)}
+.members h2{display:flex;justify-content:space-between;align-items:center}
+.members h2:before,.members h2:after{content:'';width:10vw;height:8vw;background:url(assets/twig.webp) center/contain no-repeat;transform:rotate(32deg)}
+.members h2:after{transform:scaleX(-1) rotate(32deg)}
+.members ul{display:flex;flex-wrap:wrap;justify-content:center;list-style:none;padding:0;margin:1.4vw auto 0}
+.members li{width:25%;background:url(assets/member.png) center/100% 100% no-repeat;color:var(--cream);padding:3.3% 3.2% 2.9%;font-size:1.75vw;line-height:1.35}
+.members img{display:block;width:100%;border-radius:1vw}
+.members h3{margin:.42em 0 .45em;background:var(--green);border:1px solid;border-radius:.65em;font-size:1em;padding:.16em 0}
+@media(max-width:760px){
+ .about h1{padding:14px 0}
+ .story{grid-template-columns:1fr;gap:18px;padding:6%;border-width:8px}
+ .story img{border-radius:16px}
+ .story div:before,.story div:after{display:none}
+ .members{padding:22px 2%}
+ .members li{width:50%;padding:6.6% 6.4% 5.8%;font-size:3.5vw}
+ .members img{border-radius:2vw}
 }
