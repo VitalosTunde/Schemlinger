@@ -129,13 +129,11 @@ h2.decor { font-weight: 600; }
 .about h1{position:static;color:var(--brown);text-shadow:none;text-transform:none;padding:1.6vw 0}
 .about h1:before,.about h1:after{width:22vw;background-image:url(assets/rule.webp);transform:none}
 .about h1:after{transform:scaleX(-1)}
-.story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;padding:3.6vw 4.5vw;background:var(--green);color:var(--cream);text-align:left;border-block:1.5vw double var(--brown);background-clip:padding-box}
+.story{display:grid;grid-template-columns:1fr 1fr;background:var(--green);color:var(--cream);text-align:left;border-block:1.5vw double var(--brown);background-clip:padding-box}
+.story figure{display:grid;align-items:center;margin:0;padding:3.6vw;background:url(assets/check.webp) center/100% auto}
 .story img{display:block;width:100%;border-radius:1.8vw;border:3px solid var(--cream)}
-.story div{position:relative;font-size:max(15px,1.5vw);line-height:1.35}
+.story div{align-self:center;padding:3.6vw;font-size:max(15px,1.5vw);line-height:1.35}
 .story p{text-align:justify;hyphens:auto}
-.story div:before,.story div:after{content:'';position:absolute;left:-3vw}
-.story div:before{height:100%;border-left:1px solid}
-.story div:after{top:50%;width:.9vw;height:.9vw;border:2px solid;background:var(--green);box-shadow:0 0 0 .45vw var(--green);transform:translate(-50%,-50%) rotate(45deg)}
 .story h2{font-size:max(18px,2.1vw);line-height:1.18;margin-bottom:.4em;text-wrap:balance}
 .members{padding:2vw 5% 3vw;border-bottom:.8vw double var(--brown)}
 .members h2{display:flex;justify-content:space-between;align-items:center}
@@ -147,9 +145,9 @@ h2.decor { font-weight: 600; }
 .members h3{margin:.42em 0 .45em;background:var(--green);border:1px solid;border-radius:.65em;font-size:1em;padding:.16em 0}
 @media(max-width:760px){
  .about h1{padding:14px 0}
- .story{grid-template-columns:1fr;gap:18px;padding:6%;border-width:8px}
+ .story{grid-template-columns:1fr;border-width:8px}
  .story img{border-radius:16px}
- .story div:before,.story div:after{display:none}
+ .story figure,.story div{padding:6%}
  .members{padding:22px 2%}
  .members li{width:50%;padding:6.6% 6.4% 5.8%;font-size:3.5vw}
  .members img{border-radius:2vw}
