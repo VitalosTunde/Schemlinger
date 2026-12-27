@@ -20,7 +20,7 @@ h1:before,h1:after,.decor:before,.decor:after{content:'';width:9vw;height:4.2vw;
 section{position:relative}
 h2,p{margin:0}
 h2,.about h1{font-size:2.75vw}
-#rolunk{--art-height:15.6vw;padding:.1vw 24% 3.2vw;min-height:31.2vw}
+#rolunk{--art-height:15.6vw;padding:.1vw 24% 3.2vw}
 .leaf{display:block;width:22vw;margin:.6vw auto 0}
 #rolunk h2{margin:1vw auto 2.2vw}
 #rolunk p{margin:0 auto 1.8vw}
@@ -76,7 +76,7 @@ nav.open{display:flex}
 .hero div{bottom:13%;font-size:3.4vw}
 h1{font-size:4.2vw;bottom:3%}
 h2,.about h1{font-size:clamp(18px,4.1vw,25px)}
-#rolunk{--art-height:14.5vw;padding-block:3vw 5vw;font-size:min(3.3vw,13px)}
+#rolunk{--art-height:14.5vw;min-height:31.2vw;padding-block:3vw 5vw;font-size:min(3.3vw,13px)}
 .accordion{height:12vw;right:4.5%;transform:translateY(-50%)}
 .leaf{width:32vw}
 #rolunk h2{font-size:min(4.5vw,19px)}
