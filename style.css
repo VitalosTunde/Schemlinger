@@ -1,11 +1,11 @@
 *{box-sizing:border-box}
 :root{--green:#09500d;--cream:#f8f1df;--brown:#592b0c}
-body{margin:0;background:var(--cream);font:2.1vw/1.18 Arial,sans-serif;color:var(--green);text-align:center}
+body{margin:0;background:var(--cream);font:1.8vw/1.18 Arial,sans-serif;color:var(--green);text-align:center}
 a{color:inherit;text-decoration:none}
 header,nav,.decor,.events,.hero div,h1{display:flex;align-items:center;justify-content:center}
 header,footer,#koncertek{background:var(--green);color:var(--cream)}
 header{justify-content:space-between;padding:1.9vw 2.4vw;position:relative;z-index:3;font-size:2.25vw}
-nav{gap:1.55vw;font-size:2vw}
+nav{gap:1.55vw;font-size:1.75vw}
 nav a[aria-current],header a:hover{text-decoration:underline;text-underline-offset:.2em}
 header button{display:none}
 .hero{position:relative;color:var(--cream);background:#243715}
@@ -19,7 +19,7 @@ h1:before,h1:after,.decor:before,.decor:after{content:'';width:9vw;height:4.2vw;
 .check{height:6vw;background:url(assets/check.webp) center/100% 100%}
 section{position:relative}
 h2,p{margin:0}
-h2,.about h1{font-size:3.2vw}
+h2,.about h1{font-size:2.75vw}
 #rolunk{--art-height:15.6vw;padding:.1vw 24% 3.2vw;min-height:31.2vw}
 .leaf{display:block;width:22vw;margin:.6vw auto 0}
 #rolunk h2{margin:1vw auto 2.2vw}
@@ -35,13 +35,13 @@ button:hover,.more:hover,.btn:hover{filter:brightness(1.18);box-shadow:0 0 0 2px
 .decor{gap:1.5vw;font-weight:500}
 #koncertek h2:before,#koncertek h2:after{background-image:url(assets/line.webp);width:25vw;height:5vw}
 .events{gap:2.4vw;margin:1vw auto 1.7vw}
-article{background:url(assets/ticket.webp) center/100% 100% no-repeat;width:27.3vw;height:8.3vw;color:var(--brown);display:flex;align-items:center;font-size:2vw;text-align:left;font-weight:bold}
-article div:first-child{width:34%;font-size:2.8vw;text-align:center;border-right:1px solid;line-height:1}
+article{background:url(assets/ticket.webp) center/100% 100% no-repeat;width:27.3vw;height:8.3vw;color:var(--brown);display:flex;align-items:center;font-size:1.75vw;text-align:left;font-weight:bold}
+article div:first-child{width:34%;font-size:2.45vw;text-align:center;border-right:1px solid;line-height:1}
 article div+div{padding-left:.6em}
-small{display:block;font-weight:400;font-size:.57em;margin-top:.18em}
+small{display:block;font-weight:400;font-size:1.14vw;margin-top:.18em}
 article div:first-child small{font-size:.72em;margin:0}
 .brush:before,.brush:after{width:24vw;background-image:url(assets/brush.webp)}
-#shows{background:transparent;border:2px solid;font-size:1.8vw}
+#shows{background:transparent;border:2px solid;font-size:1.6vw}
 #media{color:var(--brown);padding:2.9vw 0 1.3vw}
 #media:before,#media:after,#kapcsolat:before,#kapcsolat:after{content:'';position:absolute;top:0;left:1%;width:13%;height:10vw;background:url(assets/branch.webp) center/contain no-repeat}
 #media:after{left:auto;right:1%;transform:scaleX(-1)}
@@ -56,39 +56,41 @@ article div:first-child small{font-size:.72em;margin:0}
 #kapcsolat h2:before{transform:scaleX(-1)}
 #kapcsolat h2:after{transform:none}
 #kapcsolat p{margin:2vw auto}
-.btn{background:var(--cream);color:var(--brown);position:relative;z-index:1;font-size:1.8vw}
-footer{padding:2vw;font-size:1.6vw;font-style:italic}
+.btn{background:var(--cream);color:var(--brown);position:relative;z-index:1;font-size:1.6vw}
+footer{padding:2vw;font-size:1.4vw;font-style:italic}
 dialog{background:var(--cream);color:var(--green);width:min(90%,900px);border:0;border-radius:12px;padding:24px}
 dialog::backdrop{background:#071d11bb}
 dialog form{text-align:right}
 dialog img{width:100%;margin-top:16px}
 dialog .events{flex-direction:column}
-dialog article{font-size:min(3.6vw,23px);width:min(70vw,460px);height:min(22vw,140px)}
+dialog article{font-size:min(3.15vw,20.125px);width:min(70vw,460px);height:min(22vw,140px)}
 dialog article div:first-child{font-size:1.45em}
+dialog article div+div small{font-size:calc(.57em / .875)}
 @media(max-width:760px){
-body{font-size:15px}
+body{font-size:14px}
 header{padding:12px 5%;font-size:18px}
 header button{display:block;background:transparent;font-size:24px}
-nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--green);padding:16px;gap:18px;flex-direction:column;font-size:15px}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--green);padding:16px;gap:18px;flex-direction:column;font-size:14px}
 nav.open{display:flex}
 .hero img{height:65vw;object-fit:cover}
 .hero div{bottom:13%;font-size:3.4vw}
 h1{font-size:4.2vw;bottom:3%}
-h2,.about h1{font-size:clamp(20px,4.6vw,28px)}
-#rolunk{--art-height:14.5vw;padding-block:3vw 5vw;font-size:min(3.5vw,14px)}
+h2,.about h1{font-size:clamp(18px,4.1vw,25px)}
+#rolunk{--art-height:14.5vw;padding-block:3vw 5vw;font-size:min(3.3vw,13px)}
 .accordion{height:12vw;right:4.5%;transform:translateY(-50%)}
 .leaf{width:32vw}
-#rolunk h2{font-size:min(5vw,21px)}
+#rolunk h2{font-size:min(4.5vw,19px)}
 #rolunk p{margin-block:3vw;line-height:1.4}
-#rolunk>p{font-size:min(2.55vw,14px)}
-button,.more,.btn,#shows{padding:10px 14px;font-size:14px;border-radius:5px}
+#rolunk>p{font-size:clamp(10px,2.4vw,13px)}
+button,.more,.btn,#shows{padding:10px 14px;font-size:13px;border-radius:5px}
 #rolunk .more{font-size:inherit;padding:clamp(6px,2.5vw,10px) clamp(8px,3.5vw,14px)}
 #koncertek,#media{padding:24px 0}
 #koncertek h2:before,#koncertek h2:after,.brush:before,.brush:after{width:10vw}
 .events{flex-direction:column;margin:16px auto}
-article{width:min(80vw,380px);height:min(26vw,125px);font-size:min(4.5vw,22px)}
+article{width:min(80vw,380px);height:min(26vw,125px);font-size:min(4.05vw,19.8px)}
 article div:first-child{font-size:1.4em}
-small{font-size:.65em}
+small{font-size:min(2.925vw,14.3px)}
+dialog article div+div small{font-size:calc(.65em / .875)}
 #media h2{max-width:72%;margin:auto}
 .cards{flex-wrap:wrap;margin:15px auto}
 .cards img{width:45%}
@@ -140,7 +142,7 @@ h2.decor { font-weight: 600; }
 .members h2:before,.members h2:after{content:'';width:10vw;height:8vw;background:url(assets/twig.webp) center/contain no-repeat;transform:rotate(32deg)}
 .members h2:after{transform:scaleX(-1) rotate(32deg)}
 .members ul{display:flex;flex-wrap:wrap;justify-content:center;list-style:none;padding:0;margin:1.4vw auto 0}
-.members li{width:25%;background:url(assets/member.png) center/100% 100% no-repeat;color:var(--cream);padding:3.3% 3.2% 2.9%;font-size:1.75vw;line-height:1.35}
+.members li{width:25%;background:url(assets/member.png) center/100% 100% no-repeat;color:var(--cream);padding:3.3% 3.2% 2.9%;font-size:1.55vw;line-height:1.35}
 .members img{display:block;width:100%;border-radius:1vw}
 .members h3{margin:.42em 0 .45em;background:var(--green);border:1px solid;border-radius:.65em;font-size:1em;padding:.16em 0}
 @media(max-width:760px){
@@ -149,6 +151,6 @@ h2.decor { font-weight: 600; }
  .story img{border-radius:16px}
  .story figure,.story div{padding:6%}
  .members{padding:22px 2%}
- .members li{width:50%;padding:6.6% 6.4% 5.8%;font-size:3.5vw}
+ .members li{width:50%;padding:6.6% 6.4% 5.8%;font-size:max(12px,3.25vw)}
  .members img{border-radius:2vw}
 }
